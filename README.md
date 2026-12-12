@@ -365,7 +365,7 @@ Contributions are welcome.
 
 ## License
 
-No license has been specified yet. Add a `LICENSE` file (for example, MIT) before distributing the project or accepting outside contributions.
+Released under the MIT License.
 
 ---
 
