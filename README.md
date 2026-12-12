@@ -365,7 +365,7 @@ Contributions are welcome.
 
 ## License
 
-Released under the MIT License.
+The source code is released under the [MIT License](LICENSE).
 
 ---
 
